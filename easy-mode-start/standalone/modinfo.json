@@ -1,0 +1,13 @@
+{
+  "type": "code",
+  "modid": "easymodestart",
+  "name": "Easy Mode Start",
+  "authors": ["turone"],
+  "description": "Gives newly created characters a tin bronze pickaxe, prospecting pick, hammer, and knife.",
+  "version": "1.0.0",
+  "side": "Server",
+  "requiredOnClient": false,
+  "dependencies": {
+    "game": "1.22.7"
+  }
+}

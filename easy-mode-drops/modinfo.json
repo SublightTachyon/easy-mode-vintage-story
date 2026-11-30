@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "modid": "easymodedrops",
+  "name": "Easy Mode Drops",
+  "authors": ["turone"],
+  "description": "Block item drops, wild forage, mature pumpkins and pineapples, rod-caught fish, stackable panning finds, peat from deposits, tree felling, and mob loot yield triple quantities. Ordinary breaks drop at most one block. Mob death and carcass loot have a 50% minimum roll chance. Animals take double damage from players. Players buy from traders at half price and sell for double.",
+  "version": "1.8.0",
+  "side": "Server",
+  "requiredOnClient": false,
+  "dependencies": { "game": "1.22.0", "survival": "1.22.0" }
+}

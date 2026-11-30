@@ -1,0 +1,11 @@
+{
+  "code": "easy_mode_start_kit",
+  "name": "Easy Mode",
+  "description": "Start with a tin bronze pickaxe, prospecting pick, hammer, and knife.",
+  "items": [
+    { "code": "game:pickaxe-tinbronze", "quantity": 1 },
+    { "code": "game:prospectingpick-tinbronze", "quantity": 1 },
+    { "code": "game:hammer-tinbronze", "quantity": 1 },
+    { "code": "game:knife-generic-tinbronze", "quantity": 1 }
+  ]
+}

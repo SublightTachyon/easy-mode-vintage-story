@@ -1,0 +1,15 @@
+{
+  "type": "content",
+  "modid": "easymodestartkits",
+  "name": "Easy Mode Start (StartingKits Add-on)",
+  "authors": ["turone"],
+  "description": "Adds the selectable Easy Mode kit to StartingKits.",
+  "version": "1.0.0",
+  "side": "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": true,
+  "dependencies": {
+    "game": "1.22.6",
+    "startingkits": "1.1.0"
+  }
+}

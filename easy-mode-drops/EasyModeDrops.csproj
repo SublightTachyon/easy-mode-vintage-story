@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DisableTransitiveFrameworkReferenceDownloads>true</DisableTransitiveFrameworkReferenceDownloads>
+    <NuGetAudit>false</NuGetAudit>
+    <GamePath Condition="'$(GamePath)' == ''">/var/lib/flatpak/app/at.vintagestory.VintageStory/current/active/files/extra/vintagestory</GamePath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="VintagestoryAPI" HintPath="$(GamePath)/VintagestoryAPI.dll" Private="false" />
+    <Reference Include="VSEssentials" HintPath="$(GamePath)/Mods/VSEssentials.dll" Private="false" />
+    <Reference Include="VSSurvivalMod" HintPath="$(GamePath)/Mods/VSSurvivalMod.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(GamePath)/Lib/0Harmony.dll" Private="false" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+{
+  "worldattribute-tool-speed": "Tool speed multiplier",
+  "worldattribute-tool-speed-desc": "Multiplies block-breaking speed with tools. Stacks with Tool Mining Speed. Enter 0.1 to 20.",
+  "worldattribute-player-hardiness": "Player hardiness multiplier",
+  "worldattribute-player-hardiness-desc": "Multiplies maximum player health. Stacks with Player Health Points. Enter 0.1 to 20.",
+  "worldattribute-enemy-damage": "Enemy damage multiplier",
+  "worldattribute-enemy-damage-desc": "Multiplies damage from hostile creatures. Stacks with Creature Strength. Enter 0 to 20.",
+  "worldattribute-enemy-health": "Enemy health multiplier",
+  "worldattribute-enemy-health-desc": "Multiplies the maximum health of hostile creatures. Enter 0.1 to 20."
+}

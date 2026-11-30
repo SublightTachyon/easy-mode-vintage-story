@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "modid": "worldtuning",
+  "name": "World Tuning",
+  "authors": ["turone"],
+  "description": "Open the game's Customize screen with /worldtuning menu to edit the current world's gameplay options and live multipliers.",
+  "version": "1.2.0",
+  "side": "Universal",
+  "requiredOnClient": true,
+  "dependencies": { "game": "1.22.7" }
+}
