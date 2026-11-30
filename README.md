@@ -1,0 +1,1 @@
+# easy-mode-vintage-story
