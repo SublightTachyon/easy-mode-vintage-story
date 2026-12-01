@@ -1,0 +1,15 @@
+{
+  "type": "code",
+  "modid": "pristinestartingclothes",
+  "name": "Pristine Starting Clothes",
+  "authors": ["turone"],
+  "description": "Sets the starting clothes granted by character classes to 100% condition.",
+  "version": "1.0.0",
+  "side": "Server",
+  "requiredOnClient": false,
+  "requiredOnServer": true,
+  "dependencies": {
+    "game": "1.22.7",
+    "survival": "1.22.7"
+  }
+}

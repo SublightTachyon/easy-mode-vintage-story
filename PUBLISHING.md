@@ -1,6 +1,6 @@
 # Publishing the mods on Vintage Story ModDB
 
-Use the ZIPs already in this repo for the first upload. Create one listing per mod ID, including separate listings for the automatic and selectable editions of Easy Mode Start. All four listings can link to this same GitHub repo.
+Use the ZIPs already in this repo for the first upload. Create one listing per mod ID, including separate listings for the automatic and selectable editions of Easy Mode Start. All listings can link to this same GitHub repo.
 
 ## Choose the upload
 
@@ -9,6 +9,7 @@ Use the ZIPs already in this repo for the first upload. Create one listing per m
 | Easy Mode Drops | `easymodedrops` | [easymodedrops_1.8.0.zip](easy-mode-drops/easymodedrops_1.8.0.zip) | Server |
 | Easy Mode Start | `easymodestart` | [easymodestart_1.0.0.zip](easy-mode-start/standalone/easymodestart_1.0.0.zip) | Server |
 | Easy Mode Start for StartingKits | `easymodestartkits` | [easymodestartkits_1.0.0.zip](easy-mode-start/addon/easymodestartkits_1.0.0.zip) | Both |
+| Pristine Starting Clothes | `pristinestartingclothes` | [pristinestartingclothes_1.0.0.zip](pristine-starting-clothes/pristinestartingclothes_1.0.0.zip) | Server |
 | World Tuning | `worldtuning` | [worldtuning_1.2.0.zip](world-tuning/worldtuning_1.2.0.zip) | Both |
 
 Test each ZIP in a disposable world on Vintage Story 1.22.7 before selecting that version on the release form. Only add other game versions after testing them. Test the two starter editions separately with new characters. On the add-on listing, link to [Starting Kits 1.1.0](https://mods.vintagestory.at/startingkits) and mention its dependencies.
